@@ -1,130 +1,64 @@
+```html
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sayan Dey | Short-Form Growth — Editorial Video Editing for Coaches</title>
-  <meta name="description" content="Helping fitness coaches get clients from Reels. Raw clips → engaging, high-retention videos in 48h. DM SAMPLE for a free 20s edit." />
+  <title>Sayan Dey — Short-Form Growth for Executive &amp; Fat-Loss Coaches</title>
+  <meta name="description" content="Helping fitness coaches get clients from Reels. Raw clips to high-retention videos in 48 hours. DM SAMPLE on @sayandeymedia for a free 20s edit." />
 
-  <!-- Tailwind CSS -->
+  <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
 
-  <!-- Google Fonts: Bebas Neue, Playfair Display, Plus Jakarta Sans -->
+  <!-- Google Fonts: Bebas Neue, Playfair Display, Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Playfair+Display:ital,wght@0,600;1,500;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,500;1,600&display=swap" rel="stylesheet" />
 
+  <!-- Tailwind Custom Brand Palette & Font Tokens -->
   <script>
     tailwind.config = {
       theme: {
         extend: {
           colors: {
             matte: '#0D0D0D',
-            charcoal: '#161616',
-            borderDark: '#262626',
+            card: '#141414',
+            cardAlt: '#1B1B1B',
+            line: '#262626',
             cream: '#F4F1EA',
+            muted: '#A39E93',
             electric: '#FFE600',
             coral: '#E64833',
+            coralHover: '#f2543f'
           },
           fontFamily: {
             display: ['"Bebas Neue"', 'sans-serif'],
             serif: ['"Playfair Display"', 'serif'],
-            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
-          },
-        },
-      },
+            sans: ['"Inter"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif']
+          }
+        }
+      }
     };
   </script>
-
-  <style>
-    body {
-      background-color: #0D0D0D;
-      color: #F4F1EA;
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    /* Subtle editorial grain on warm cream sections */
-    .cream-paper {
-      background-color: #F4F1EA;
-      color: #0D0D0D;
-      background-image: radial-gradient(rgba(13, 13, 13, 0.045) 1px, transparent 0);
-      background-size: 16px 16px;
-    }
-
-    /* Smooth SVG retention curve transitions */
-    .retention-curve {
-      transition: opacity 0.32s ease, transform 0.32s ease;
-    }
-
-    /* Smooth FAQ accordion transitions */
-    .faq-content {
-      display: grid;
-      grid-template-rows: 0fr;
-      transition: grid-template-rows 0.28s ease;
-    }
-    .faq-item.active .faq-content {
-      grid-template-rows: 1fr;
-    }
-    .faq-inner {
-      overflow: hidden;
-    }
-    .faq-item.active .faq-icon {
-      transform: rotate(45deg);
-    }
-
-    /* Custom scrollbar */
-    ::-webkit-scrollbar {
-      width: 8px;
-    }
-    ::-webkit-scrollbar-track {
-      background: #0D0D0D;
-    }
-    ::-webkit-scrollbar-thumb {
-      background: #262626;
-      border-radius: 9999px;
-    }
-    ::-webkit-scrollbar-thumb:hover {
-      background: #3d3d3d;
-    }
-  </style>
 </head>
-<body class="bg-matte text-cream selection:bg-electric selection:text-matte overflow-x-hidden">
+<body class="bg-matte text-cream font-sans antialiased selection:bg-electric selection:text-matte overflow-x-hidden">
 
-  <!-- Toast Banner for One-Tap Handle Copy -->
-  <div id="toast" role="status" aria-live="polite" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 translate-y-3 transition-all duration-300 w-[92%] max-w-md">
-    <div class="bg-electric text-matte text-xs sm:text-sm font-extrabold px-4 py-3 rounded-2xl shadow-2xl border border-matte/20 flex items-center justify-center gap-2 text-center">
-      <span class="inline-block w-2 h-2 rounded-full bg-matte shrink-0"></span>
-      <span id="toast-text">Copied @sayandeymedia — open Instagram and DM 'SAMPLE'</span>
-    </div>
-  </div>
-
-  <!-- 1. STICKY MINIMALIST TOP BAR -->
-  <header class="sticky top-0 z-40 bg-matte/90 backdrop-blur-md border-b border-borderDark">
-    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
-      <!-- Left: Brand Mark -->
-      <a href="#" class="group flex flex-col leading-none">
-        <span class="flex items-center gap-1.5 font-display text-2xl sm:text-[28px] tracking-wider text-cream">
+  <!-- 1. Sticky Top Navigation Bar -->
+  <header class="sticky top-0 z-50 bg-matte/92 backdrop-blur-md border-b border-line">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-3.5 flex items-center justify-between gap-4">
+      <a href="#" class="group inline-flex flex-col">
+        <span class="font-display text-2xl sm:text-[26px] tracking-wide leading-none text-cream inline-flex items-center gap-2">
           SAYAN DEY
-          <span class="w-2 h-2 rounded-full bg-electric inline-block group-hover:scale-125 transition-transform"></span>
+          <span class="w-2 h-2 rounded-full bg-electric inline-block"></span>
         </span>
-        <span class="text-[11px] font-semibold text-cream/60 tracking-wide">@sayandeymedia</span>
+        <span class="text-xs text-muted group-hover:text-cream transition-colors mt-0.5">@sayandeymedia</span>
       </a>
 
-      <!-- Center Quick Nav (Desktop/Tablet) -->
-      <nav class="hidden md:flex items-center gap-6 text-xs font-bold uppercase tracking-wider text-cream/70">
-        <a href="#revamps" class="hover:text-electric transition-colors">Portfolio</a>
-        <a href="#storefront" class="hover:text-electric transition-colors">Highlights</a>
-        <a href="#system" class="hover:text-electric transition-colors">3-Step System</a>
-        <a href="#offer" class="hover:text-electric transition-colors">Free Sample</a>
-      </nav>
-
-      <!-- Right: Compact Coral-Red CTA Button -->
       <a
-        href="https://www.instagram.com/sayandeymedia?dmpr=MTJ3MmNva3UwOW5pYg=="
+        href="https://www.instagram.com/sayandeymedia/"
         target="_blank"
-        rel="noopener noreferrer"
-        class="inline-flex items-center gap-1.5 bg-coral hover:bg-coral/90 active:scale-[0.98] text-cream font-extrabold text-xs sm:text-sm px-4 py-2.5 rounded-full transition-all shadow-lg shadow-coral/20 shrink-0"
+        rel="noopener"
+        class="bg-coral hover:bg-coralHover active:scale-[0.98] text-white font-bold text-xs sm:text-sm px-4 sm:px-5 py-2.5 rounded-full inline-flex items-center gap-1.5 transition-all shadow-lg shadow-coral/15"
       >
         <span>DM "SAMPLE"</span>
         <span aria-hidden="true">↗</span>
@@ -132,891 +66,439 @@
     </div>
   </header>
 
-  <main>
-    <!-- 2. HERO SECTION (#0D0D0D) -->
-    <section class="pt-12 pb-16 sm:pt-20 sm:pb-24 px-4 sm:px-6 border-b border-borderDark">
-      <div class="max-w-4xl mx-auto">
-        <!-- Eyebrow Badge -->
-        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-charcoal border border-borderDark mb-6">
-          <span class="text-[11px] sm:text-xs font-extrabold tracking-wider text-cream/90 uppercase">
-            FOR EXECUTIVE &amp; FAT-LOSS COACHES • ⚡ 48H HANDS-OFF DELIVERY
-          </span>
+  <main class="max-w-5xl mx-auto px-4 sm:px-6">
+
+    <!-- 2. Hero Section -->
+    <section class="py-12 sm:py-16 md:py-20 border-b border-line">
+      <div class="inline-flex flex-wrap items-center gap-2 bg-card border border-line text-cream text-[11px] sm:text-xs font-semibold tracking-wider uppercase px-3.5 py-2 rounded-full mb-6">
+        <span>FOR EXECUTIVE &amp; FAT-LOSS COACHES</span>
+        <span class="text-muted">•</span>
+        <span class="text-electric">⚡ 48H HANDS-OFF DELIVERY</span>
+      </div>
+
+      <h1 class="font-display text-[50px] sm:text-7xl md:text-[84px] leading-[0.95] tracking-tight uppercase mb-5">
+        <span class="block text-cream">HELPING FITNESS COACHES GET</span>
+        <span class="block text-electric">CLIENTS FROM REELS.</span>
+      </h1>
+
+      <p class="text-muted text-base sm:text-lg max-w-2xl leading-relaxed mb-8">
+        <strong class="text-cream font-semibold">Raw clips → engaging, high-retention videos.</strong>
+        You record raw talking-head footage—I engineer the hook,
+        <span class="font-serif italic text-cream">editorial graphics</span>,
+        and sound design in 48 hours.
+      </p>
+
+      <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5">
+        <a
+          href="https://www.instagram.com/sayandeymedia/"
+          target="_blank"
+          rel="noopener"
+          class="bg-coral hover:bg-coralHover active:scale-[0.99] text-white font-bold text-sm sm:text-base px-7 py-4 rounded-2xl inline-flex items-center justify-center gap-2 transition-all shadow-xl shadow-coral/20"
+        >
+          <span>DM "SAMPLE" for a Free 20s Edit</span>
+          <span aria-hidden="true">↗</span>
+        </a>
+
+        <a
+          href="#portfolio"
+          class="bg-card hover:bg-cardAlt border border-line text-cream font-semibold text-sm sm:text-base px-6 py-4 rounded-2xl inline-flex items-center justify-center gap-2 transition-colors"
+        >
+          <span>Watch Sample Edits</span>
+          <span aria-hidden="true">↓</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- 3. Live Portfolio Section (#portfolio) -->
+    <section id="portfolio" class="py-12 sm:py-16 border-b border-line">
+      <div class="mb-8">
+        <p class="text-electric text-xs font-bold tracking-[0.16em] uppercase mb-1.5">LIVE PORTFOLIO</p>
+        <h2 class="font-display text-4xl sm:text-5xl tracking-wide uppercase text-cream leading-none mb-2">
+          WATCH THE EDITS ON INSTAGRAM
+        </h2>
+        <p class="text-muted text-sm sm:text-base">
+          Tap any card to open and watch the live Reel on
+          <span class="text-electric font-semibold">@sayandeymedia</span>
+        </p>
+      </div>
+
+      <!-- Responsive 3-Column Desktop / 1-Column Mobile Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+        <!-- Card 1: Ad Revamp Hook -->
+        <a
+          href="https://www.instagram.com/reel/DgmJwAmCUPk/"
+          target="_blank"
+          rel="noopener"
+          class="group bg-card border border-line hover:border-neutral-600 rounded-3xl overflow-hidden flex flex-col transition-all duration-200 hover:-translate-y-1"
+        >
+          <div class="relative w-full aspect-[9/16] bg-neutral-950 overflow-hidden">
+            <!-- Top Overlay Pills -->
+            <div class="absolute top-3.5 left-3.5 right-3.5 z-10 flex items-center justify-between pointer-events-none">
+              <span class="bg-matte/80 backdrop-blur-md border border-white/15 text-cream text-xs font-bold px-3 py-1.5 rounded-full">
+                01 / 03
+              </span>
+              <span class="bg-coral text-white text-xs font-bold px-3.5 py-1.5 rounded-full shadow-md">
+                Watch Reel ↗
+              </span>
+            </div>
+
+            <!-- Reel 1 Thumbnail -->
+            <img
+              src="reel-1.jpg"
+              data-fallback="https://raw.githubusercontent.com/sayandey9647-cloud/sayandey-site/main/reel-1.jpg"
+              alt="Reel 01 — Ad Revamp Hook Stop Cardio Cover"
+              class="w-full h-full object-cover object-center group-hover:scale-[1.02] transition-transform duration-300"
+              onerror="handleImgError(this)"
+            />
+
+            <!-- Clean Dark Fallback (Shown only if both local & GitHub raw fail) -->
+            <div class="fallback-card hidden absolute inset-0 flex-col items-center justify-center p-6 text-center bg-cardAlt">
+              <span class="text-electric text-xs font-bold tracking-widest uppercase mb-2">REEL #01 • AD REVAMP HOOK</span>
+              <span class="text-cream text-sm font-semibold border border-line bg-card px-4 py-2.5 rounded-xl">
+                Watch live on @sayandeymedia ↗
+              </span>
+            </div>
+
+            <!-- Centered Bottom Circular Play Badge -->
+            <div class="absolute bottom-4 left-1/2 -translate-x-1/2 z-10 w-11 h-11 rounded-full bg-matte/80 backdrop-blur-md border border-white/20 flex items-center justify-center text-cream text-sm group-hover:bg-coral group-hover:border-coral transition-colors">
+              ▶
+            </div>
+          </div>
+
+          <div class="p-5 flex-1 flex flex-col justify-between border-t border-line">
+            <div>
+              <p class="text-electric text-[11px] font-bold tracking-widest uppercase mb-1.5">
+                REEL #01 • AD REVAMP HOOK
+              </p>
+              <h3 class="text-cream font-bold text-base sm:text-[17px] leading-snug mb-2">
+                Opening hook — "Stop doing cardio to burn fat..."
+              </h3>
+              <p class="text-muted text-xs sm:text-sm leading-relaxed">
+                High-contrast pattern-interrupt hook engineered to stop executive scroll in the first 2 seconds.
+              </p>
+            </div>
+            <div class="mt-4 pt-3.5 border-t border-line/80 flex items-center justify-between text-[11px] font-bold tracking-wider uppercase text-cream group-hover:text-electric transition-colors">
+              <span>OPEN LIVE REEL ON INSTAGRAM ↗</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Card 2: Visual Contrast -->
+        <a
+          href="https://www.instagram.com/reel/DgsCfqGTUyp/"
+          target="_blank"
+          rel="noopener"
+          class="group bg-card border border-line hover:border-neutral-600 rounded-3xl overflow-hidden flex flex-col transition-all duration-200 hover:-translate-y-1"
+        >
+          <div class="relative w-full aspect-[9/16] bg-neutral-950 overflow-hidden">
+            <!-- Top Overlay Pills -->
+            <div class="absolute top-3.5 left-3.5 right-3.5 z-10 flex items-center justify-between pointer-events-none">
+              <span class="bg-matte/80 backdrop-blur-md border border-white/15 text-cream text-xs font-bold px-3 py-1.5 rounded-full">
+                02 / 03
+              </span>
+              <span class="bg-coral text-white text-xs font-bold px-3.5 py-1.5 rounded-full shadow-md">
+                Watch Reel ↗
+              </span>
+            </div>
+
+            <!-- Reel 2 Thumbnail -->
+            <img
+              src="reel-2.jpg"
+              data-fallback="https://raw.githubusercontent.com/sayandey9647-cloud/sayandey-site/main/reel-2.jpg"
+              alt="Reel 02 — Visual Contrast Editorial Edit Cover"
+              class="w-full h-full object-cover object-center group-hover:scale-[1.02] transition-transform duration-300"
+              onerror="handleImgError(this)"
+            />
+
+            <!-- Clean Dark Fallback -->
+            <div class="fallback-card hidden absolute inset-0 flex-col items-center justify-center p-6 text-center bg-cardAlt">
+              <span class="text-electric text-xs font-bold tracking-widest uppercase mb-2">REEL #02 • VISUAL CONTRAST</span>
+              <span class="text-cream text-sm font-semibold border border-line bg-card px-4 py-2.5 rounded-xl">
+                Watch live on @sayandeymedia ↗
+              </span>
+            </div>
+
+            <!-- Centered Bottom Circular Play Badge -->
+            <div class="absolute bottom-4 left-1/2 -translate-x-1/2 z-10 w-11 h-11 rounded-full bg-matte/80 backdrop-blur-md border border-white/20 flex items-center justify-center text-cream text-sm group-hover:bg-coral group-hover:border-coral transition-colors">
+              ▶
+            </div>
+          </div>
+
+          <div class="p-5 flex-1 flex flex-col justify-between border-t border-line">
+            <div>
+              <p class="text-electric text-[11px] font-bold tracking-widest uppercase mb-1.5">
+                REEL #02 • VISUAL CONTRAST
+              </p>
+              <h3 class="text-cream font-bold text-base sm:text-[17px] leading-snug mb-2">
+                Opening hook — "Than the person who doesn't go to the gym..."
+              </h3>
+              <p class="text-muted text-xs sm:text-sm leading-relaxed">
+                Story-driven visual contrast pairing editorial typography with sharp pacing and comedic framing.
+              </p>
+            </div>
+            <div class="mt-4 pt-3.5 border-t border-line/80 flex items-center justify-between text-[11px] font-bold tracking-wider uppercase text-cream group-hover:text-electric transition-colors">
+              <span>OPEN LIVE REEL ON INSTAGRAM ↗</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Card 3: Science Breakdown -->
+        <a
+          href="https://www.instagram.com/reel/DgxNQaXzjF4/"
+          target="_blank"
+          rel="noopener"
+          class="group bg-card border border-line hover:border-neutral-600 rounded-3xl overflow-hidden flex flex-col transition-all duration-200 hover:-translate-y-1"
+        >
+          <div class="relative w-full aspect-[9/16] bg-neutral-950 overflow-hidden">
+            <!-- Top Overlay Pills -->
+            <div class="absolute top-3.5 left-3.5 right-3.5 z-10 flex items-center justify-between pointer-events-none">
+              <span class="bg-matte/80 backdrop-blur-md border border-white/15 text-cream text-xs font-bold px-3 py-1.5 rounded-full">
+                03 / 03
+              </span>
+              <span class="bg-coral text-white text-xs font-bold px-3.5 py-1.5 rounded-full shadow-md">
+                Watch Reel ↗
+              </span>
+            </div>
+
+            <!-- Reel 3 Thumbnail -->
+            <img
+              src="reel-3.jpg"
+              data-fallback="https://raw.githubusercontent.com/sayandey9647-cloud/sayandey-site/main/reel-3.jpg"
+              alt="Reel 03 — Sleep vs Exercise Science Breakdown Cover"
+              class="w-full h-full object-cover object-center group-hover:scale-[1.02] transition-transform duration-300"
+              onerror="handleImgError(this)"
+            />
+
+            <!-- Clean Dark Fallback -->
+            <div class="fallback-card hidden absolute inset-0 flex-col items-center justify-center p-6 text-center bg-cardAlt">
+              <span class="text-electric text-xs font-bold tracking-widest uppercase mb-2">REEL #03 • SCIENCE BREAKDOWN</span>
+              <span class="text-cream text-sm font-semibold border border-line bg-card px-4 py-2.5 rounded-xl">
+                Watch live on @sayandeymedia ↗
+              </span>
+            </div>
+
+            <!-- Centered Bottom Circular Play Badge -->
+            <div class="absolute bottom-4 left-1/2 -translate-x-1/2 z-10 w-11 h-11 rounded-full bg-matte/80 backdrop-blur-md border border-white/20 flex items-center justify-center text-cream text-sm group-hover:bg-coral group-hover:border-coral transition-colors">
+              ▶
+            </div>
+          </div>
+
+          <div class="p-5 flex-1 flex flex-col justify-between border-t border-line">
+            <div>
+              <p class="text-electric text-[11px] font-bold tracking-widest uppercase mb-1.5">
+                REEL #03 • SCIENCE BREAKDOWN
+              </p>
+              <h3 class="text-cream font-bold text-base sm:text-[17px] leading-snug mb-2">
+                Opening hook — "Do what I do: Sleep vs. Exercise..."
+              </h3>
+              <p class="text-muted text-xs sm:text-sm leading-relaxed">
+                Clean visual dichotomy that simplifies fat-loss science into an authoritative, save-worthy Reel.
+              </p>
+            </div>
+            <div class="mt-4 pt-3.5 border-t border-line/80 flex items-center justify-between text-[11px] font-bold tracking-wider uppercase text-cream group-hover:text-electric transition-colors">
+              <span>OPEN LIVE REEL ON INSTAGRAM ↗</span>
+            </div>
+          </div>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- 4. Retention Architecture Section -->
+    <section class="py-12 sm:py-16 border-b border-line">
+      <div class="mb-8">
+        <p class="text-electric text-xs font-bold tracking-[0.16em] uppercase mb-1.5">RETENTION ARCHITECTURE</p>
+        <h2 class="font-display text-4xl sm:text-5xl tracking-wide uppercase text-cream leading-none">
+          BUILT TO STOP THE SCROLL &amp; CONVERT
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+        <!-- Feature 1 -->
+        <div class="bg-card border border-line rounded-2xl p-6">
+          <p class="text-electric text-xs font-bold tracking-wider uppercase mb-2">01 • 2-Second Hook Engineering</p>
+          <p class="text-muted text-sm leading-relaxed">
+            Visual pattern interrupts, kinetic typography, and tight opening cuts that keep busy executives watching past frame one.
+          </p>
         </div>
 
-        <!-- Condensed Display Headline -->
-        <h1 class="font-display text-5xl sm:text-7xl md:text-[84px] tracking-wide leading-[0.96] text-cream uppercase mb-6">
-          Helping Fitness Coaches Get
-          <span class="text-electric block sm:inline">Clients From Reels.</span>
-        </h1>
+        <!-- Feature 2 -->
+        <div class="bg-card border border-line rounded-2xl p-6">
+          <p class="text-electric text-xs font-bold tracking-wider uppercase mb-2">02 • Editorial Motion &amp; B-Roll</p>
+          <p class="text-muted text-sm leading-relaxed">
+            Clean, authoritative editorial graphics and pacing tailored to fitness, fat-loss, and executive health coaching.
+          </p>
+        </div>
 
-        <!-- Subheadline matching live Instagram bio -->
-        <p class="text-base sm:text-xl text-cream/80 max-w-2xl leading-relaxed mb-8">
-          <strong class="text-cream font-bold">Raw clips → engaging, high-retention videos.</strong> You record raw talking-head footage—I engineer the hook, editorial graphics, and sound design in 48 hours.
+        <!-- Feature 3 -->
+        <div class="bg-card border border-line rounded-2xl p-6">
+          <p class="text-electric text-xs font-bold tracking-wider uppercase mb-2">03 • Crisp Sound Design</p>
+          <p class="text-muted text-sm leading-relaxed">
+            Subtle risers, impact accents, and vocal clarity engineered for phone speakers without noisy gimmick effects.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Zero-Friction 48H Workflow Section -->
+    <section class="py-12 sm:py-16 border-b border-line">
+      <div class="mb-8">
+        <p class="text-electric text-xs font-bold tracking-[0.16em] uppercase mb-1.5">HOW IT WORKS</p>
+        <h2 class="font-display text-4xl sm:text-5xl tracking-wide uppercase text-cream leading-none">
+          ZERO-FRICTION 48H WORKFLOW
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+        <!-- Step 1 -->
+        <div class="bg-card border border-line rounded-2xl p-6">
+          <p class="font-display text-xl tracking-wide text-electric mb-1.5">01 / SEND RAW FOOTAGE</p>
+          <h3 class="text-cream font-bold text-lg mb-2">DM "SAMPLE" on Instagram</h3>
+          <p class="text-muted text-sm leading-relaxed">
+            Share one raw 30–60s talking-head clip. No scripting templates or complicated briefs needed.
+          </p>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="bg-card border border-line rounded-2xl p-6">
+          <p class="font-display text-xl tracking-wide text-electric mb-1.5">02 / RETENTION EDIT</p>
+          <h3 class="text-cream font-bold text-lg mb-2">Delivered in 48 Hours</h3>
+          <p class="text-muted text-sm leading-relaxed">
+            I rebuild the opening hook, add custom editorial graphics, tight B-roll pacing, and clean sound design.
+          </p>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="bg-card border border-line rounded-2xl p-6">
+          <p class="font-display text-xl tracking-wide text-electric mb-1.5">03 / SCALE WITH PROOF</p>
+          <h3 class="text-cream font-bold text-lg mb-2">Test Before You Commit</h3>
+          <p class="text-muted text-sm leading-relaxed">
+            Post your free 20-second sample edit first. Only move to a monthly retainer if you love the quality.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Bottom CTA & Direct Contact Box -->
+    <section class="py-12 sm:py-16">
+      <div class="bg-card border border-line rounded-3xl p-6 sm:p-10">
+        <p class="text-electric text-xs font-bold tracking-[0.16em] uppercase mb-2">START WITH A FREE TEST</p>
+        <h2 class="font-display text-4xl sm:text-6xl tracking-wide uppercase text-cream leading-[0.98] mb-3">
+          SEND ONE RAW CLIP. GET A FREE 20S EDIT.
+        </h2>
+        <p class="text-muted text-sm sm:text-base max-w-xl mb-7">
+          Message <strong class="text-cream font-semibold">"SAMPLE"</strong> to
+          <strong class="text-cream font-semibold">@sayandeymedia</strong> on Instagram or reach out directly by email.
         </p>
 
-        <!-- Dual Action CTA Row -->
-        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 mb-4">
+        <div class="flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center gap-3">
           <a
-            href="https://www.instagram.com/sayandeymedia?dmpr=MTJ3MmNva3UwOW5pYg=="
+            href="https://www.instagram.com/sayandeymedia/"
             target="_blank"
-            rel="noopener noreferrer"
-            class="inline-flex items-center justify-center gap-2 bg-coral hover:bg-coral/90 active:scale-[0.99] text-cream font-extrabold text-sm sm:text-base px-7 py-4 rounded-2xl transition-all shadow-xl shadow-coral/20"
+            rel="noopener"
+            class="bg-coral hover:bg-coralHover active:scale-[0.99] text-white font-bold text-sm sm:text-base px-6 py-4 rounded-2xl inline-flex items-center justify-center gap-2 transition-all shadow-lg shadow-coral/20"
           >
-            <span>DM "SAMPLE" for a Free 20s Edit</span>
+            <span>DM "SAMPLE" on Instagram</span>
             <span aria-hidden="true">↗</span>
+          </a>
+
+          <a
+            href="mailto:sayan@sayandey.in"
+            class="bg-cardAlt hover:bg-neutral-800 border border-line text-cream font-semibold text-sm sm:text-base px-5 py-4 rounded-2xl inline-flex items-center justify-center gap-2 transition-colors"
+          >
+            <span aria-hidden="true">✉</span>
+            <span>sayan@sayandey.in</span>
           </a>
 
           <button
             type="button"
-            onclick="copyText('sayandeymedia', &quot;Copied @sayandeymedia — open Instagram and DM 'SAMPLE'&quot;)"
-            class="inline-flex items-center justify-center gap-2 bg-charcoal hover:bg-borderDark/70 active:scale-[0.99] text-cream border border-borderDark font-bold text-sm sm:text-base px-6 py-4 rounded-2xl transition-all"
+            onclick="copyEmail()"
+            class="bg-transparent hover:bg-electric/10 border border-electric/40 text-electric font-bold text-sm px-5 py-4 rounded-2xl inline-flex items-center justify-center gap-2 transition-colors cursor-pointer"
           >
-            <svg class="w-4 h-4 text-electric shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-              <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
-              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
-            </svg>
-            <span>Copy @sayandeymedia</span>
+            <span>Copy Email</span>
           </button>
         </div>
-
-        <!-- Direct Email Contact Line -->
-        <div class="flex flex-wrap items-center gap-2 text-xs sm:text-sm text-cream/70 mb-12">
-          <span>Prefer email? Send your raw clip link directly to</span>
-          <a
-            href="mailto:sayan@sayandey.in?subject=Free%2020s%20Sample%20Edit%20Request&body=Hi%20Sayan%2C%0A%0AHere%20is%20my%20raw%20clip%20link%20for%20a%20free%2020-second%20retention%20edit%3A%20"
-            class="font-extrabold text-electric hover:underline inline-flex items-center gap-1"
-          >
-            <span>sayan@sayandey.in</span>
-            <span aria-hidden="true">↗</span>
-          </a>
-        </div>
-
-        <!-- Interactive Retention Curve Preview Card -->
-        <div class="bg-charcoal border border-borderDark rounded-3xl p-5 sm:p-8 shadow-2xl">
-          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
-            <div>
-              <span class="text-[11px] font-extrabold tracking-widest text-electric uppercase block mb-1">
-                Interactive Retention Preview
-              </span>
-              <h2 class="font-display text-2xl sm:text-3xl tracking-wide text-cream uppercase">
-                First 3 Seconds Decide Everything
-              </h2>
-            </div>
-
-            <!-- Mode Toggle -->
-            <div class="inline-flex p-1.5 bg-matte border border-borderDark rounded-2xl self-start sm:self-auto" role="tablist" aria-label="Retention Curve Mode">
-              <button
-                id="btn-raw"
-                type="button"
-                role="tab"
-                aria-selected="true"
-                onclick="setRetentionMode('raw')"
-                class="px-3.5 sm:px-4 py-2 rounded-xl text-xs font-extrabold transition-all bg-coral text-cream shadow"
-              >
-                Raw Talking-Head
-              </button>
-              <button
-                id="btn-edit"
-                type="button"
-                role="tab"
-                aria-selected="false"
-                onclick="setRetentionMode('edit')"
-                class="px-3.5 sm:px-4 py-2 rounded-xl text-xs font-extrabold transition-all text-cream/70 hover:text-cream"
-              >
-                Sayan Dey Retention Edit
-              </button>
-            </div>
-          </div>
-
-          <!-- Status Pill -->
-          <div id="retention-status" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-coral/15 border border-coral/40 text-coral text-xs font-bold mb-5">
-            <span class="w-2 h-2 rounded-full bg-coral"></span>
-            <span>72% drop at 0:03 — Static camera &amp; slow intro</span>
-          </div>
-
-          <!-- Inline SVG Retention Chart -->
-          <div class="w-full overflow-hidden">
-            <svg viewBox="0 0 640 235" class="w-full h-auto block" aria-label="Viewer retention curve comparison">
-              <!-- Horizontal Reference Lines -->
-              <line x1="48" y1="28" x2="616" y2="28" stroke="#262626" stroke-dasharray="4 4" />
-              <line x1="48" y1="82" x2="616" y2="82" stroke="#262626" stroke-dasharray="4 4" />
-              <line x1="48" y1="136" x2="616" y2="136" stroke="#262626" stroke-dasharray="4 4" />
-              <line x1="48" y1="190" x2="616" y2="190" stroke="#262626" />
-
-              <!-- 0:03 Critical Hook Marker -->
-              <line x1="126" y1="20" x2="126" y2="190" stroke="#FFE600" stroke-opacity="0.35" stroke-dasharray="3 3" />
-
-              <!-- Y-Axis Labels -->
-              <text x="8" y="32" fill="#8A8A8A" font-size="11" font-weight="700">100%</text>
-              <text x="14" y="86" fill="#8A8A8A" font-size="11" font-weight="700">65%</text>
-              <text x="14" y="140" fill="#8A8A8A" font-size="11" font-weight="700">30%</text>
-              <text x="22" y="194" fill="#8A8A8A" font-size="11" font-weight="700">0%</text>
-
-              <!-- X-Axis Timestamps -->
-              <text x="48" y="214" fill="#8A8A8A" font-size="11" font-weight="700">0:00</text>
-              <text x="114" y="214" fill="#FFE600" font-size="11" font-weight="800">0:03</text>
-              <text x="242" y="214" fill="#8A8A8A" font-size="11" font-weight="700">0:10</text>
-              <text x="418" y="214" fill="#8A8A8A" font-size="11" font-weight="700">0:20</text>
-              <text x="582" y="214" fill="#8A8A8A" font-size="11" font-weight="700">0:30</text>
-
-              <!-- Subtle Ghost Guide Curve -->
-              <path
-                d="M 48 30 C 84 32, 106 38, 126 52 C 195 62, 315 74, 445 80 C 525 83, 575 85, 614 87"
-                fill="none"
-                stroke="#FFE600"
-                stroke-width="2"
-                stroke-opacity="0.16"
-                stroke-dasharray="5 5"
-              />
-
-              <!-- Curve A: Raw Talking-Head Clip -->
-              <g id="curve-raw" class="retention-curve">
-                <path
-                  d="M 48 30 C 78 33, 98 44, 126 144 C 148 174, 225 178, 365 180 C 485 182, 560 183, 614 184"
-                  fill="none"
-                  stroke="#E64833"
-                  stroke-width="4"
-                  stroke-linecap="round"
-                />
-                <circle cx="126" cy="144" r="6" fill="#E64833" stroke="#0D0D0D" stroke-width="2" />
-                <rect x="138" y="128" width="144" height="28" rx="14" fill="#E64833" />
-                <text x="210" y="146" text-anchor="middle" fill="#F4F1EA" font-size="11" font-weight="800">
-                  72% DROP AT 0:03
-                </text>
-              </g>
-
-              <!-- Curve B: Sayan Dey Retention Edit -->
-              <g id="curve-edit" class="retention-curve opacity-0 pointer-events-none">
-                <path
-                  d="M 48 30 C 84 32, 106 38, 126 52 C 195 62, 315 74, 445 80 C 525 83, 575 85, 614 87"
-                  fill="none"
-                  stroke="#FFE600"
-                  stroke-width="4"
-                  stroke-linecap="round"
-                />
-                <circle cx="126" cy="52" r="6" fill="#FFE600" stroke="#0D0D0D" stroke-width="2" />
-                <rect x="138" y="36" width="228" height="28" rx="14" fill="#FFE600" />
-                <text x="252" y="54" text-anchor="middle" fill="#0D0D0D" font-size="11" font-weight="800">
-                  65%+ HOLD • INTERRUPTS EVERY 3–5s
-                </text>
-              </g>
-            </svg>
-          </div>
-
-          <p id="retention-note" class="text-xs sm:text-sm text-cream/75 pt-4 mt-2 border-t border-borderDark">
-            Unedited talking-head clips lose busy executives before your best coaching insight even starts.
-          </p>
-        </div>
       </div>
     </section>
 
-    <!-- 3. SELECTED REVAMPS — 3-REEL PORTFOLIO SHOWCASE (#revamps) -->
-    <section id="revamps" class="py-16 sm:py-24 px-4 sm:px-6 border-b border-borderDark">
-      <div class="max-w-5xl mx-auto">
-        <!-- Section Header -->
-        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
-          <div>
-            <span class="text-xs font-extrabold tracking-widest text-electric uppercase block mb-2">
-              LIVE PORTFOLIO
-            </span>
-            <h2 class="font-display text-4xl sm:text-6xl tracking-wide text-cream uppercase leading-none">
-              Watch the Edits on Instagram
-            </h2>
-          </div>
-          <p class="text-xs sm:text-sm font-semibold text-cream/70">
-            Tap any card to open and watch the live Reel on <span class="text-electric">@sayandeymedia</span>
-          </p>
-        </div>
+    <!-- 7. Footer -->
+    <footer class="py-7 border-t border-line flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-muted">
+      <span>© 2026 SAYAN DEY • @sayandeymedia</span>
+      <span>Built for Executive &amp; Fat-Loss Coaches</span>
+    </footer>
 
-        <!-- 3-Column 9:16 Vertical Cards -->
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
-
-          <!-- CARD 01: AD REVAMP STOP CARDIO -->
-          <a
-            href="https://www.instagram.com/reel/DgmJwAmCUPk/?dmpr=eGxjcmttanF4Ym9q"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="group bg-charcoal border border-borderDark hover:border-electric rounded-3xl overflow-hidden flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 shadow-2xl"
-          >
-            <div>
-              <!-- Real 9:16 Thumbnail Image -->
-              <div class="aspect-[9/16] bg-matte relative border-b border-borderDark overflow-hidden">
-                <img
-                  src="reel-1.jpg"
-                  alt="AD REVAMP STOP CARDIO Reel Thumbnail"
-                  onerror="handleThumbError(this, 'reel-1.jpg', 'REEL #01 • AD REVAMP HOOK')"
-                  class="w-full h-full object-cover object-center group-hover:scale-[1.03] transition-transform duration-500"
-                />
-
-                <!-- Subtle Top Overlay Badges -->
-                <div class="absolute top-4 left-4 right-4 flex items-center justify-between z-10 pointer-events-none">
-                  <span class="text-[10px] font-extrabold tracking-widest uppercase px-2.5 py-1 rounded-full bg-matte/85 backdrop-blur-sm border border-borderDark text-cream">
-                    01 / 03
-                  </span>
-                  <span class="inline-flex items-center gap-1 text-[11px] font-extrabold px-3 py-1 rounded-full bg-coral text-cream shadow-md group-hover:bg-electric group-hover:text-matte transition-colors">
-                    <span>Watch Reel</span>
-                    <span aria-hidden="true">↗</span>
-                  </span>
-                </div>
-
-                <!-- Subtle Bottom Play Pill -->
-                <div class="absolute bottom-4 left-1/2 -translate-x-1/2 z-10 pointer-events-none">
-                  <div class="w-11 h-11 rounded-full bg-matte/85 backdrop-blur-sm border border-borderDark group-hover:border-electric group-hover:bg-electric group-hover:text-matte text-cream flex items-center justify-center transition-all shadow-lg">
-                    <svg class="w-4 h-4 ml-0.5" fill="currentColor" viewBox="0 0 24 24">
-                      <polygon points="6 4 20 12 6 20 6 4"></polygon>
-                    </svg>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Card Breakdown Copy -->
-              <div class="p-6">
-                <span class="text-[11px] font-extrabold tracking-widest text-electric uppercase block mb-1.5">
-                  REEL #01 • AD REVAMP HOOK
-                </span>
-                <h3 class="text-base sm:text-lg font-extrabold text-cream mb-3">
-                  Opening hook — "Stop doing cardio to burn fat..."
-                </h3>
-                <ul class="space-y-2 text-xs sm:text-sm text-cream/75">
-                  <li class="flex items-start gap-2">
-                    <span class="text-electric font-bold">•</span>
-                    <span>High-contrast pattern-interrupt hook built to stop busy executives mid-scroll.</span>
-                  </li>
-                  <li class="flex items-start gap-2">
-                    <span class="text-electric font-bold">•</span>
-                    <span>Tight kinetic typography + punchy sub-bass cuts synced to vocal emphasis.</span>
-                  </li>
-                </ul>
-              </div>
-            </div>
-
-            <div class="px-6 pb-6">
-              <div class="w-full py-3 px-4 rounded-xl bg-matte group-hover:bg-electric text-cream group-hover:text-matte border border-borderDark group-hover:border-electric text-center text-xs font-extrabold uppercase tracking-wider transition-colors">
-                Open Live Reel on Instagram ↗
-              </div>
-            </div>
-          </a>
-
-          <!-- CARD 02: THAN THE PERSON WHO MORE UNHEALTHIER -->
-          <a
-            href="https://www.instagram.com/reel/DgsCfqGTUyp/?lqvp=MTRqenZiNXBnOGpzNw=="
-            target="_blank"
-            rel="noopener noreferrer"
-            class="group bg-charcoal border border-borderDark hover:border-electric rounded-3xl overflow-hidden flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 shadow-2xl"
-          >
-            <div>
-              <!-- Real 9:16 Thumbnail Image -->
-              <div class="aspect-[9/16] bg-matte relative border-b border-borderDark overflow-hidden">
-                <img
-                  src="reel-2.jpg"
-                  alt="Visual Contrast Reel Thumbnail"
-                  onerror="handleThumbError(this, 'reel-2.jpg', 'REEL #02 • VISUAL CONTRAST')"
-                  class="w-full h-full object-cover object-center group-hover:scale-[1.03] transition-transform duration-500"
-                />
-
-                <!-- Subtle Top Overlay Badges -->
-                <div class="absolute top-4 left-4 right-4 flex items-center justify-between z-10 pointer-events-none">
-                  <span class="text-[10px] font-extrabold tracking-widest uppercase px-2.5 py-1 rounded-full bg-matte/85 backdrop-blur-sm border border-borderDark text-cream">
-                    02 / 03
-                  </span>
-                  <span class="inline-flex items-center gap-1 text-[11px] font-extrabold px-3 py-1 rounded-full bg-coral text-cream shadow-md group-hover:bg-electric group-hover:text-matte transition-colors">
-                    <span>Watch Reel</span>
-                    <span aria-hidden="true">↗</span>
-                  </span>
-                </div>
-
-                <!-- Subtle Bottom Play Pill -->
-                <div class="absolute bottom-4 left-1/2 -translate-x-1/2 z-10 pointer-events-none">
-                  <div class="w-11 h-11 rounded-full bg-matte/85 backdrop-blur-sm border border-borderDark group-hover:border-electric group-hover:bg-electric group-hover:text-matte text-cream flex items-center justify-center transition-all shadow-lg">
-                    <svg class="w-4 h-4 ml-0.5" fill="currentColor" viewBox="0 0 24 24">
-                      <polygon points="6 4 20 12 6 20 6 4"></polygon>
-                    </svg>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Card Breakdown Copy -->
-              <div class="p-6">
-                <span class="text-[11px] font-extrabold tracking-widest text-coral uppercase block mb-1.5">
-                  REEL #02 • VISUAL CONTRAST
-                </span>
-                <h3 class="text-base sm:text-lg font-extrabold text-cream mb-3">
-                  Opening hook — "The person who..."
-                </h3>
-                <ul class="space-y-2 text-xs sm:text-sm text-cream/75">
-                  <li class="flex items-start gap-2">
-                    <span class="text-coral font-bold">•</span>
-                    <span>Story-driven visual contrast pairing clean editorial serif/sans typography with comedic framing.</span>
-                  </li>
-                  <li class="flex items-start gap-2">
-                    <span class="text-coral font-bold">•</span>
-                    <span>Warm `#F4F1EA` paper backdrop breaks dark-feed fatigue to hold viewer retention.</span>
-                  </li>
-                </ul>
-              </div>
-            </div>
-
-            <div class="px-6 pb-6">
-              <div class="w-full py-3 px-4 rounded-xl bg-matte group-hover:bg-electric text-cream group-hover:text-matte border border-borderDark group-hover:border-electric text-center text-xs font-extrabold uppercase tracking-wider transition-colors">
-                Open Live Reel on Instagram ↗
-              </div>
-            </div>
-          </a>
-
-          <!-- CARD 03: DO WHAT I DO — SLEEP VS EXERCISE -->
-          <a
-            href="https://www.instagram.com/reel/DgxNQaXzjF4/?hvrq=MTljOWR2YzkzN2Q4aQ=="
-            target="_blank"
-            rel="noopener noreferrer"
-            class="group bg-charcoal border border-borderDark hover:border-electric rounded-3xl overflow-hidden flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 shadow-2xl"
-          >
-            <div>
-              <!-- Real 9:16 Thumbnail Image -->
-              <div class="aspect-[9/16] bg-matte relative border-b border-borderDark overflow-hidden">
-                <img
-                  src="reel-3.jpg"
-                  alt="Sleep vs Exercise Science Breakdown Reel Thumbnail"
-                  onerror="handleThumbError(this, 'reel-3.jpg', 'REEL #03 • SCIENCE BREAKDOWN')"
-                  class="w-full h-full object-cover object-center group-hover:scale-[1.03] transition-transform duration-500"
-                />
-
-                <!-- Subtle Top Overlay Badges -->
-                <div class="absolute top-4 left-4 right-4 flex items-center justify-between z-10 pointer-events-none">
-                  <span class="text-[10px] font-extrabold tracking-widest uppercase px-2.5 py-1 rounded-full bg-matte/85 backdrop-blur-sm border border-borderDark text-cream">
-                    03 / 03
-                  </span>
-                  <span class="inline-flex items-center gap-1 text-[11px] font-extrabold px-3 py-1 rounded-full bg-coral text-cream shadow-md group-hover:bg-electric group-hover:text-matte transition-colors">
-                    <span>Watch Reel</span>
-                    <span aria-hidden="true">↗</span>
-                  </span>
-                </div>
-
-                <!-- Subtle Bottom Play Pill -->
-                <div class="absolute bottom-4 left-1/2 -translate-x-1/2 z-10 pointer-events-none">
-                  <div class="w-11 h-11 rounded-full bg-matte/85 backdrop-blur-sm border border-borderDark group-hover:border-electric group-hover:bg-electric group-hover:text-matte text-cream flex items-center justify-center transition-all shadow-lg">
-                    <svg class="w-4 h-4 ml-0.5" fill="currentColor" viewBox="0 0 24 24">
-                      <polygon points="6 4 20 12 6 20 6 4"></polygon>
-                    </svg>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Card Breakdown Copy -->
-              <div class="p-6">
-                <span class="text-[11px] font-extrabold tracking-widest text-electric uppercase block mb-1.5">
-                  REEL #03 • SCIENCE BREAKDOWN
-                </span>
-                <h3 class="text-base sm:text-lg font-extrabold text-cream mb-3">
-                  Opening hook — "If I have to pick between..."
-                </h3>
-                <ul class="space-y-2 text-xs sm:text-sm text-cream/75">
-                  <li class="flex items-start gap-2">
-                    <span class="text-electric font-bold">•</span>
-                    <span>Translates Huberman &amp; Dr. Rhonda Patrick glucose science into plain-English comparison bars (<strong class="text-cream">THE RESULT / 2x / week</strong>).</span>
-                  </li>
-                  <li class="flex items-start gap-2">
-                    <span class="text-electric font-bold">•</span>
-                    <span>Minimalist piano pacing + clean dialogue cuts designed for executive retention.</span>
-                  </li>
-                </ul>
-              </div>
-            </div>
-
-            <div class="px-6 pb-6">
-              <div class="w-full py-3 px-4 rounded-xl bg-matte group-hover:bg-electric text-cream group-hover:text-matte border border-borderDark group-hover:border-electric text-center text-xs font-extrabold uppercase tracking-wider transition-colors">
-                Open Live Reel on Instagram ↗
-              </div>
-            </div>
-          </a>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- 4. INSTAGRAM STOREFRONT STRIP (MATCHING LIVE HIGHLIGHTS) -->
-    <section id="storefront" class="py-12 sm:py-16 px-4 sm:px-6 border-b border-borderDark">
-      <div class="max-w-4xl mx-auto">
-        <div class="bg-charcoal border border-borderDark rounded-3xl p-6 sm:p-8 flex flex-col md:flex-row items-center justify-between gap-8">
-          <div class="text-center md:text-left">
-            <span class="text-[11px] font-extrabold tracking-widest text-electric uppercase block mb-1.5">
-              INSTAGRAM STOREFRONT
-            </span>
-            <h2 class="font-display text-3xl sm:text-4xl tracking-wide text-cream uppercase">
-              Explore Our Live Highlights
-            </h2>
-            <p class="text-xs sm:text-sm text-cream/70 mt-1 max-w-md">
-              Inspect before-and-after edits, our zero-risk sample offer, and our 3-step production workflow directly on <strong class="text-cream">@sayandeymedia</strong>.
-            </p>
-          </div>
-
-          <!-- 3 Highlight Circles matching live profile icons -->
-          <div class="flex items-center justify-center gap-5 sm:gap-7 shrink-0">
-            <!-- Highlight 1: REVAMPS -->
-            <a
-              href="https://www.instagram.com/sayandeymedia?dmpr=MTJ3MmNva3UwOW5pYg=="
-              target="_blank"
-              rel="noopener noreferrer"
-              class="group flex flex-col items-center gap-2"
-            >
-              <div class="w-20 h-20 rounded-full bg-matte border-2 border-borderDark group-hover:border-electric flex flex-col items-center justify-center p-2 transition-colors">
-                <!-- Split-Frame Play Icon -->
-                <svg viewBox="0 0 64 44" class="w-11 h-8" fill="none">
-                  <path d="M22 6 H16 V12 M22 38 H16 V32 M42 6 H48 V12 M42 38 H48 V32" stroke="#F4F1EA" stroke-width="2.5" stroke-linecap="round" />
-                  <circle cx="13" cy="22" r="7" stroke="#F4F1EA" stroke-width="2.5" />
-                  <circle cx="13" cy="22" r="3" fill="#F4F1EA" />
-                  <path d="M20 22 H28 M25 19 L28 22 L25 25" stroke="#F4F1EA" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
-                  <path d="M34 22 H42 M39 19 L42 22 L39 25" stroke="#FFE600" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
-                  <circle cx="51" cy="22" r="7" stroke="#FFE600" stroke-width="2.5" />
-                  <polygon points="49.5,19 54,22 49.5,25" fill="#FFE600" />
-                </svg>
-                <span class="text-[8px] font-extrabold tracking-widest text-cream mt-0.5">REVAMPS</span>
-              </div>
-              <span class="text-xs font-bold text-cream/80 group-hover:text-electric transition-colors">Revamps</span>
-            </a>
-
-            <!-- Highlight 2: OFFER -->
-            <a
-              href="https://www.instagram.com/sayandeymedia?dmpr=MTJ3MmNva3UwOW5pYg=="
-              target="_blank"
-              rel="noopener noreferrer"
-              class="group flex flex-col items-center gap-2"
-            >
-              <div class="w-20 h-20 rounded-full bg-matte border-2 border-borderDark group-hover:border-electric flex flex-col items-center justify-center p-2 transition-colors">
-                <!-- Shield-Checkmark Icon -->
-                <svg viewBox="0 0 64 44" class="w-11 h-8" fill="none">
-                  <path d="M32 4 L47 10 V22 C47 31 40.5 37.5 32 40 C23.5 37.5 17 31 17 22 V10 L32 4 Z" stroke="#F4F1EA" stroke-width="2.5" stroke-linejoin="round" />
-                  <path d="M25.5 22.5 L30 27 L39.5 17.5" stroke="#FFE600" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
-                </svg>
-                <span class="text-[8px] font-extrabold tracking-widest text-cream mt-0.5">OFFER</span>
-              </div>
-              <span class="text-xs font-bold text-cream/80 group-hover:text-electric transition-colors">Offer</span>
-            </a>
-
-            <!-- Highlight 3: SYSTEM -->
-            <a
-              href="https://www.instagram.com/sayandeymedia?dmpr=MTJ3MmNva3UwOW5pYg=="
-              target="_blank"
-              rel="noopener noreferrer"
-              class="group flex flex-col items-center gap-2"
-            >
-              <div class="w-20 h-20 rounded-full bg-matte border-2 border-borderDark group-hover:border-electric flex flex-col items-center justify-center p-2 transition-colors">
-                <!-- Three-Node Workflow Icon -->
-                <svg viewBox="0 0 64 44" class="w-11 h-8" fill="none">
-                  <circle cx="32" cy="10" r="5.5" stroke="#F4F1EA" stroke-width="2.3" />
-                  <circle cx="32" cy="10" r="2" fill="#F4F1EA" />
-                  <circle cx="18" cy="32" r="5.5" stroke="#F4F1EA" stroke-width="2.3" />
-                  <circle cx="18" cy="32" r="2" fill="#F4F1EA" />
-                  <circle cx="46" cy="32" r="5.5" stroke="#FFE600" stroke-width="2.3" />
-                  <circle cx="46" cy="32" r="2" fill="#FFE600" />
-                  <line x1="22" y1="26" x2="28" y2="16" stroke="#F4F1EA" stroke-width="2" stroke-linecap="round" />
-                  <line x1="36" y1="16" x2="42" y2="26" stroke="#FFE600" stroke-width="2" stroke-linecap="round" />
-                  <line x1="24" y1="32" x2="39" y2="32" stroke="#F4F1EA" stroke-width="2" stroke-linecap="round" />
-                </svg>
-                <span class="text-[8px] font-extrabold tracking-widest text-cream mt-0.5">SYSTEM</span>
-              </div>
-              <span class="text-xs font-bold text-cream/80 group-hover:text-electric transition-colors">System</span>
-            </a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 5. FULL-BLEED WARM CREAM (#F4F1EA) SECTION — "THE 3-STEP SYSTEM" -->
-    <section id="system" class="cream-paper py-16 sm:py-24 px-4 sm:px-6 border-b border-matte/15">
-      <div class="max-w-3xl mx-auto">
-        <!-- Bold Matte-Black Header + Coral-Red Accent Bar -->
-        <div class="text-center mb-12">
-          <span class="text-xs font-extrabold tracking-widest text-matte/60 uppercase block mb-2">
-            Hands-Off Execution
-          </span>
-          <h2 class="font-display text-5xl sm:text-6xl tracking-wide text-matte uppercase leading-none">
-            THE 3-STEP SYSTEM
-          </h2>
-          <div class="w-24 h-1.5 bg-coral rounded-full mx-auto mt-4"></div>
-        </div>
-
-        <!-- Three Stacked Dark (#0D0D0D) Modular Cards -->
-        <div class="space-y-5">
-          <!-- Step 01 -->
-          <div class="bg-matte text-cream rounded-3xl p-6 sm:p-8 shadow-xl flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-6">
-            <div class="inline-flex items-center justify-center w-14 h-10 rounded-full bg-electric text-matte text-base font-extrabold shrink-0">
-              01
-            </div>
-            <div>
-              <h3 class="font-display text-2xl sm:text-3xl tracking-wide text-cream uppercase">
-                HOOK EXTRACTION
-              </h3>
-              <p class="text-sm sm:text-base text-cream/80 mt-1">
-                First 3 seconds engineered to capture executive attention.
-              </p>
-            </div>
-          </div>
-
-          <!-- Step 02 -->
-          <div class="bg-matte text-cream rounded-3xl p-6 sm:p-8 shadow-xl flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-6">
-            <div class="inline-flex items-center justify-center w-14 h-10 rounded-full bg-electric text-matte text-base font-extrabold shrink-0">
-              02
-            </div>
-            <div>
-              <h3 class="font-display text-2xl sm:text-3xl tracking-wide text-cream uppercase">
-                VISUAL PACING
-              </h3>
-              <p class="text-sm sm:text-base text-cream/80 mt-1">
-                Custom cream &amp; dark-mode editorial cards, kinetic captions, and sound design.
-              </p>
-            </div>
-          </div>
-
-          <!-- Step 03 -->
-          <div class="bg-matte text-cream rounded-3xl p-6 sm:p-8 shadow-xl flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-6">
-            <div class="inline-flex items-center justify-center w-14 h-10 rounded-full bg-electric text-matte text-base font-extrabold shrink-0">
-              03
-            </div>
-            <div>
-              <h3 class="font-display text-2xl sm:text-3xl tracking-wide text-cream uppercase">
-                ZERO-TIME WORKFLOW
-              </h3>
-              <p class="text-sm sm:text-base text-cream/80 mt-1">
-                You only record raw talking-head video; finished edits delivered in 48h.
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 6. ZERO-RISK OFFER SECTION (#0D0D0D) -->
-    <section id="offer" class="py-16 sm:py-24 px-4 sm:px-6 border-b border-borderDark">
-      <div class="max-w-3xl mx-auto">
-        <div class="bg-charcoal border border-borderDark rounded-3xl p-8 sm:p-14 text-center shadow-2xl relative overflow-hidden">
-          <!-- Subtle Top Gradient Bar -->
-          <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-coral via-electric to-coral"></div>
-
-          <!-- Eyebrow -->
-          <span class="text-xs sm:text-sm font-extrabold tracking-[0.22em] text-cream uppercase block mb-3">
-            ZERO RISK
-          </span>
-
-          <!-- Big Condensed Headline -->
-          <h2 class="font-display text-6xl sm:text-8xl tracking-wide text-electric uppercase leading-none mb-5">
-            TEST IT FIRST
-          </h2>
-
-          <!-- Subcopy -->
-          <p class="text-base sm:text-xl text-cream/85 max-w-xl mx-auto leading-relaxed mb-9">
-            Send 1 raw clip for a custom <span class="font-serif italic text-2xl sm:text-3xl text-cream">20-second</span> retention edit before paying anything.
-          </p>
-
-          <!-- Primary Coral-Red CTA + Copy Handle Button -->
-          <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3.5 max-w-lg mx-auto mb-6">
-            <a
-              href="https://www.instagram.com/sayandeymedia?dmpr=MTJ3MmNva3UwOW5pYg=="
-              target="_blank"
-              rel="noopener noreferrer"
-              class="inline-flex items-center justify-center gap-2 bg-coral hover:bg-coral/90 active:scale-[0.98] text-cream font-extrabold text-sm sm:text-base px-7 py-4 rounded-2xl transition-all shadow-xl shadow-coral/25"
-            >
-              <span>DM "SAMPLE" on Instagram</span>
-              <span aria-hidden="true">↗</span>
-            </a>
-
-            <button
-              type="button"
-              onclick="copyText('sayandeymedia', &quot;Copied @sayandeymedia — open Instagram and DM 'SAMPLE'&quot;)"
-              class="inline-flex items-center justify-center gap-2 bg-matte hover:bg-borderDark/70 active:scale-[0.98] text-cream border border-borderDark font-bold text-sm sm:text-base px-6 py-4 rounded-2xl transition-all"
-            >
-              <svg class="w-4 h-4 text-electric shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
-                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
-              </svg>
-              <span>Copy @sayandeymedia</span>
-            </button>
-          </div>
-
-          <!-- Direct Email Option with Mailto + One-Tap Copy Email -->
-          <div class="pt-6 border-t border-borderDark/80 max-w-lg mx-auto flex flex-col sm:flex-row items-center justify-center gap-3">
-            <a
-              href="mailto:sayan@sayandey.in?subject=Free%2020s%20Sample%20Edit%20Request&body=Hi%20Sayan%2C%0A%0AHere%20is%20my%20raw%20clip%20link%20for%20a%20free%2020-second%20retention%20edit%3A%20"
-              class="inline-flex items-center justify-center gap-2 text-sm sm:text-base font-extrabold text-cream hover:text-electric transition-colors"
-            >
-              <svg class="w-4 h-4 text-electric shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-                <rect x="2" y="4" width="20" height="16" rx="3"></rect>
-                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
-              </svg>
-              <span>sayan@sayandey.in</span>
-              <span aria-hidden="true">↗</span>
-            </a>
-
-            <button
-              type="button"
-              onclick="copyText('sayan@sayandey.in', 'Copied sayan@sayandey.in to clipboard')"
-              class="inline-flex items-center justify-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-matte hover:bg-borderDark/80 border border-borderDark text-xs font-bold text-cream/90 hover:text-electric transition-colors"
-            >
-              <svg class="w-3.5 h-3.5 text-electric shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
-                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
-              </svg>
-              <span>Copy Email</span>
-            </button>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 7. CLEAN ACCORDION FAQ (4 ITEMS) -->
-    <section class="py-16 sm:py-24 px-4 sm:px-6 border-b border-borderDark">
-      <div class="max-w-3xl mx-auto">
-        <div class="mb-10">
-          <span class="text-xs font-extrabold tracking-widest text-electric uppercase block mb-2">
-            ANSWERS
-          </span>
-          <h2 class="font-display text-4xl sm:text-5xl tracking-wide text-cream uppercase">
-            Frequently Asked Questions
-          </h2>
-        </div>
-
-        <div class="space-y-3" id="faq-container">
-          <!-- FAQ 1 -->
-          <div class="faq-item active bg-charcoal border border-borderDark rounded-2xl overflow-hidden">
-            <button
-              type="button"
-              onclick="toggleFaq(this)"
-              aria-expanded="true"
-              class="w-full px-5 sm:px-6 py-5 text-left flex items-center justify-between gap-4 font-bold text-sm sm:text-base text-cream hover:text-electric transition-colors"
-            >
-              <span>How does the free 20-second sample work?</span>
-              <span class="faq-icon text-xl font-bold text-electric transition-transform duration-200 shrink-0">+</span>
-            </button>
-            <div class="faq-content">
-              <div class="faq-inner">
-                <p class="px-5 sm:px-6 pb-5 text-xs sm:text-sm text-cream/75 leading-relaxed">
-                  Open <a href="https://www.instagram.com/sayandeymedia?dmpr=MTJ3MmNva3UwOW5pYg==" target="_blank" rel="noopener noreferrer" class="text-electric underline font-semibold">@sayandeymedia</a> on Instagram, send <strong class="text-cream">"SAMPLE"</strong> with a link to one raw talking-head video (or point me to an existing Reel on your feed), and I'll send back a finished 20-second editorial retention edit within 48 hours—zero payment or commitment upfront.
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <!-- FAQ 2 -->
-          <div class="faq-item bg-charcoal border border-borderDark rounded-2xl overflow-hidden">
-            <button
-              type="button"
-              onclick="toggleFaq(this)"
-              aria-expanded="false"
-              class="w-full px-5 sm:px-6 py-5 text-left flex items-center justify-between gap-4 font-bold text-sm sm:text-base text-cream hover:text-electric transition-colors"
-            >
-              <span>What kind of raw footage do I need to send?</span>
-              <span class="faq-icon text-xl font-bold text-electric transition-transform duration-200 shrink-0">+</span>
-            </button>
-            <div class="faq-content">
-              <div class="faq-inner">
-                <p class="px-5 sm:px-6 pb-5 text-xs sm:text-sm text-cream/75 leading-relaxed">
-                  Any unedited iPhone/Android talking-head clip, Loom recording, or long-form podcast/YouTube segment works. As long as your audio is clear and the fitness advice is sharp, I handle the hook cut, cream/dark editorial cards, and subtle sound design.
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <!-- FAQ 3 -->
-          <div class="faq-item bg-charcoal border border-borderDark rounded-2xl overflow-hidden">
-            <button
-              type="button"
-              onclick="toggleFaq(this)"
-              aria-expanded="false"
-              class="w-full px-5 sm:px-6 py-5 text-left flex items-center justify-between gap-4 font-bold text-sm sm:text-base text-cream hover:text-electric transition-colors"
-            >
-              <span>How fast is turnaround?</span>
-              <span class="faq-icon text-xl font-bold text-electric transition-transform duration-200 shrink-0">+</span>
-            </button>
-            <div class="faq-content">
-              <div class="faq-inner">
-                <p class="px-5 sm:px-6 pb-5 text-xs sm:text-sm text-cream/75 leading-relaxed">
-                  Every sample and client edit is delivered within <strong class="text-cream">48 hours</strong> in crisp <strong class="text-electric">1080p</strong> vertical format, framed safely for Instagram's 4:5 profile grid and Reels UI overlays.
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <!-- FAQ 4 -->
-          <div class="faq-item bg-charcoal border border-borderDark rounded-2xl overflow-hidden">
-            <button
-              type="button"
-              onclick="toggleFaq(this)"
-              aria-expanded="false"
-              class="w-full px-5 sm:px-6 py-5 text-left flex items-center justify-between gap-4 font-bold text-sm sm:text-base text-cream hover:text-electric transition-colors"
-            >
-              <span>How do we work together if I like the sample?</span>
-              <span class="faq-icon text-xl font-bold text-electric transition-transform duration-200 shrink-0">+</span>
-            </button>
-            <div class="faq-content">
-              <div class="faq-inner">
-                <p class="px-5 sm:px-6 pb-5 text-xs sm:text-sm text-cream/75 leading-relaxed">
-                  Once you see how your footage looks with the retention edit, you can pick a simple weekly or monthly batch package with no long-term lock-in contracts. You drop raw clips into a shared folder, and finished Reels come back every 48 hours.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
   </main>
 
-  <!-- 8. FOOTER -->
-  <footer class="py-10 px-4 sm:px-6 bg-matte">
-    <div class="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
-      <div class="text-xs sm:text-sm font-bold text-cream/85 flex flex-wrap items-center justify-center sm:justify-start gap-2">
-        <span>© 2026 Sayan Dey | Short-Form Growth</span>
-        <span class="text-cream/40">•</span>
-        <span class="text-electric">sayandey.in</span>
-        <span class="text-cream/40">•</span>
-        <a
-          href="mailto:sayan@sayandey.in?subject=Free%2020s%20Sample%20Edit%20Request&body=Hi%20Sayan%2C%0A%0AHere%20is%20my%20raw%20clip%20link%20for%20a%20free%2020-second%20retention%20edit%3A%20"
-          class="text-cream hover:text-electric underline transition-colors"
-        >
-          sayan@sayandey.in
-        </a>
-        <span class="text-cream/40">•</span>
-        <a
-          href="https://www.instagram.com/sayandeymedia?dmpr=MTJ3MmNva3UwOW5pYg=="
-          target="_blank"
-          rel="noopener noreferrer"
-          class="text-cream hover:text-electric underline transition-colors"
-        >
-          @sayandeymedia ↗
-        </a>
-      </div>
+  <!-- Sleek Electric-Yellow Toast Notification -->
+  <div
+    id="copy-toast"
+    role="status"
+    aria-live="polite"
+    class="fixed bottom-6 left-1/2 -translate-x-1/2 translate-y-4 opacity-0 pointer-events-none bg-electric text-matte font-bold text-xs sm:text-sm px-5 py-3 rounded-full shadow-2xl transition-all duration-200 z-50"
+  >
+    Copied sayan@sayandey.in
+  </div>
 
-      <a
-        href="https://www.instagram.com/sayandeymedia?dmpr=MTJ3MmNva3UwOW5pYg=="
-        target="_blank"
-        rel="noopener noreferrer"
-        class="text-xs font-extrabold uppercase tracking-wider px-4 py-2 rounded-full bg-charcoal hover:bg-coral text-cream border border-borderDark hover:border-coral transition-colors"
-      >
-        DM "SAMPLE" ↗
-      </a>
-    </div>
-  </footer>
-
-  <!-- Interactive JavaScript -->
+  <!-- Image Fallback & Clipboard Script -->
   <script>
-    // 1. Universal One-Tap Copy (Handle & Email) with Clipboard API + execCommand fallback
-    let toastTimeout = null;
-
-    function triggerToast(message) {
-      const toast = document.getElementById('toast');
-      const toastText = document.getElementById('toast-text');
-      toastText.textContent = message;
-
-      toast.classList.remove('opacity-0', 'translate-y-3');
-      toast.classList.add('opacity-100', 'translate-y-0');
-
-      clearTimeout(toastTimeout);
-      toastTimeout = setTimeout(() => {
-        toast.classList.add('opacity-0', 'translate-y-3');
-        toast.classList.remove('opacity-100', 'translate-y-0');
-      }, 3000);
-    }
-
-    function fallbackCopy(text, message) {
+    /**
+     * Retries loading the image directly from Sayan's public GitHub repository
+     * if the local relative path fails, and reveals a clean dark fallback card
+     * only if both sources are unreachable.
+     */
+    function handleImgError(img) {
       try {
-        const textarea = document.createElement('textarea');
-        textarea.value = text;
-        textarea.setAttribute('readonly', '');
-        textarea.style.position = 'fixed';
-        textarea.style.opacity = '0';
-        document.body.appendChild(textarea);
-        textarea.select();
-        textarea.setSelectionRange(0, 99999);
-        const success = document.execCommand('copy');
-        document.body.removeChild(textarea);
-        if (success) triggerToast(message);
+        if (!img.dataset.retried && img.dataset.fallback) {
+          img.dataset.retried = 'true';
+          img.src = img.dataset.fallback;
+          return;
+        }
+        img.style.display = 'none';
+        const fallbackCard = img.parentElement.querySelector('.fallback-card');
+        if (fallbackCard) {
+          fallbackCard.classList.remove('hidden');
+          fallbackCard.classList.add('flex');
+        }
       } catch (err) {
-        // Silent fail if restricted
+        console.error('Image fallback handler error:', err);
       }
     }
 
-    function copyText(text, message) {
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(text)
-          .then(() => triggerToast(message))
-          .catch(() => fallbackCopy(text, message));
-      } else {
-        fallbackCopy(text, message);
+    /**
+     * Copies 'sayan@sayandey.in' to the clipboard using execCommand for full
+     * mobile & iframe compatibility and shows the confirmation toast.
+     */
+    function copyEmail() {
+      const email = 'sayan@sayandey.in';
+      try {
+        const tempTextarea = document.createElement('textarea');
+        tempTextarea.value = email;
+        tempTextarea.setAttribute('readonly', '');
+        tempTextarea.style.position = 'fixed';
+        tempTextarea.style.opacity = '0';
+        document.body.appendChild(tempTextarea);
+        tempTextarea.select();
+        tempTextarea.setSelectionRange(0, 99999);
+        document.execCommand('copy');
+        document.body.removeChild(tempTextarea);
+        showToast();
+      } catch (err) {
+        console.error('Clipboard copy failed:', err);
       }
     }
 
-    // 2. Interactive Retention Curve Toggle
-    function setRetentionMode(mode) {
-      const btnRaw = document.getElementById('btn-raw');
-      const btnEdit = document.getElementById('btn-edit');
-      const curveRaw = document.getElementById('curve-raw');
-      const curveEdit = document.getElementById('curve-edit');
-      const status = document.getElementById('retention-status');
-      const note = document.getElementById('retention-note');
-
-      if (mode === 'raw') {
-        btnRaw.className = 'px-3.5 sm:px-4 py-2 rounded-xl text-xs font-extrabold transition-all bg-coral text-cream shadow';
-        btnRaw.setAttribute('aria-selected', 'true');
-        btnEdit.className = 'px-3.5 sm:px-4 py-2 rounded-xl text-xs font-extrabold transition-all text-cream/70 hover:text-cream';
-        btnEdit.setAttribute('aria-selected', 'false');
-
-        curveRaw.classList.remove('opacity-0', 'pointer-events-none');
-        curveEdit.classList.add('opacity-0', 'pointer-events-none');
-
-        status.className = 'inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-coral/15 border border-coral/40 text-coral text-xs font-bold mb-5';
-        status.innerHTML = '<span class="w-2 h-2 rounded-full bg-coral"></span><span>72% drop at 0:03 — Static camera &amp; slow intro</span>';
-        note.textContent = 'Unedited talking-head clips lose busy executives before your best coaching insight even starts.';
-      } else {
-        btnEdit.className = 'px-3.5 sm:px-4 py-2 rounded-xl text-xs font-extrabold transition-all bg-electric text-matte shadow';
-        btnEdit.setAttribute('aria-selected', 'true');
-        btnRaw.className = 'px-3.5 sm:px-4 py-2 rounded-xl text-xs font-extrabold transition-all text-cream/70 hover:text-cream';
-        btnRaw.setAttribute('aria-selected', 'false');
-
-        curveEdit.classList.remove('opacity-0', 'pointer-events-none');
-        curveRaw.classList.add('opacity-0', 'pointer-events-none');
-
-        status.className = 'inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-electric/15 border border-electric/40 text-electric text-xs font-bold mb-5';
-        status.innerHTML = '<span class="w-2 h-2 rounded-full bg-electric"></span><span>65%+ sustained hold — Pattern interrupts every 3–5 seconds</span>';
-        note.textContent = 'Tight 0:00 hook cuts, cream editorial cards, and crisp sound design keep viewers watching to the end.';
-      }
-    }
-
-    // 3. FAQ Accordion
-    function toggleFaq(button) {
-      const item = button.closest('.faq-item');
-      const isOpen = item.classList.contains('active');
-
-      document.querySelectorAll('.faq-item').forEach((el) => {
-        el.classList.remove('active');
-        const btn = el.querySelector('button');
-        if (btn) btn.setAttribute('aria-expanded', 'false');
-      });
-
-      if (!isOpen) {
-        item.classList.add('active');
-        button.setAttribute('aria-expanded', 'true');
-      }
-    }
-
-    // 4. Clean Fallback for Local Reel Thumbnail Files in Sandbox Preview
-    function handleThumbError(imgEl, filename, label) {
-      const wrapper = imgEl.parentElement;
-      if (!wrapper || wrapper.dataset.fallbackApplied === 'true') return;
-      wrapper.dataset.fallbackApplied = 'true';
-
-      imgEl.style.display = 'none';
-
-      const fallback = document.createElement('div');
-      fallback.className = 'w-full h-full bg-matte flex flex-col items-center justify-center p-6 text-center select-none';
-      fallback.innerHTML = `
-        <span class="text-[10px] font-extrabold tracking-widest text-electric uppercase mb-2">${label}</span>
-        <div class="px-3.5 py-2 rounded-xl bg-charcoal border border-borderDark text-xs font-bold text-cream/90 mb-3">
-          Place <span class="text-electric font-extrabold">${filename}</span> in site folder
-        </div>
-        <span class="inline-flex items-center gap-1 text-[11px] font-extrabold px-3 py-1.5 rounded-full bg-coral/15 border border-coral/40 text-coral">
-          Watch on Instagram ↗
-        </span>
-      `;
-      wrapper.appendChild(fallback);
+    function showToast() {
+      const toast = document.getElementById('copy-toast');
+      if (!toast) return;
+      toast.classList.remove('opacity-0', 'translate-y-4');
+      toast.classList.add('opacity-100', 'translate-y-0');
+      setTimeout(() => {
+        toast.classList.remove('opacity-100', 'translate-y-0');
+        toast.classList.add('opacity-0', 'translate-y-4');
+      }, 2400);
     }
   </script>
 </body>
 </html>
+```
